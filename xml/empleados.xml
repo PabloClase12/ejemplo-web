@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+        <empleado id="10">
+                <nombre>Manolo</nombre>
+                <apellido>Perez</apellido>
+                <edad>30</edad>
+                <departamento>Desarrollador</departamento>
+                <cargo>Senior</cargo>
+        </empleado>
+        <empleado id="20">
+                <nombre>Ana</nombre>
+                <apellido>Gómez</apellido>
+                <edad>28</edad>
+                <departamento>Diseño</departamento>
+                <cargo>Junior</cargo>
+        </empleado>
+</empleados>
