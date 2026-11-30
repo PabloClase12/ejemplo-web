@@ -1,0 +1,20 @@
+{
+    "empleados": [
+        {
+            "id": 10,
+            "nombre": "Manolo",
+            "apellido": "Perez",
+            "edad": 30,
+            "departamento": "Desarrollador",
+            "cargo": "Senior"
+        },
+        {
+            "id": 20,
+            "nombre": "Ana",
+            "apellido": "Gómez",
+            "edad": 28,
+            "departamento": "Diseño",
+            "cargo": "Junior"
+        }
+    ]
+}
